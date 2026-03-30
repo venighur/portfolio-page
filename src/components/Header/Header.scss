@@ -1,0 +1,23 @@
+.header {
+  position: fixed;
+  height: 5rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgb(246, 243, 237);
+  background: rgb(1, 1, 39);
+  padding: 0 2rem;
+  z-index: 50;
+
+  &__link {
+    color: rgb(246, 243, 237);
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-left: 1.5rem;
+    transition: color ease 0.2s;
+    &:hover {
+      color: rgb(228, 255, 128);
+    }
+  }
+}

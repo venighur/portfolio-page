@@ -1,0 +1,18 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 2.5rem 2rem;
+  border-top: 1px solid rgb(246, 243, 237);
+
+  &__socials {
+    display: flex;
+    justify-content: space-between;
+    width: 13rem;
+  }
+
+  a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(246, 243, 237);
+  }
+}
