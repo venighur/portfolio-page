@@ -7,3 +7,9 @@
     justify-content: space-between;
   }
 }
+
+@media (max-width: 786px) {
+  .portfolio__list {
+    display: block;
+  }
+}

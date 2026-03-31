@@ -68,3 +68,14 @@
     }
   }
 }
+
+@media (max-width: 786px) {
+  .carousel {
+    &__container {
+      width: 100%;
+    }
+    &__wrapper {
+      width: 100%;
+    }
+  }
+}

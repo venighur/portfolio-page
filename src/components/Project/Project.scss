@@ -34,6 +34,7 @@
   &__content {
     display: flex;
     justify-content: space-between;
+    flex-direction: row-reverse;
     padding: 3rem;
     height: calc(100vh - 5rem);
   }
@@ -64,6 +65,22 @@
     height: 100vh;
     &.show {
       display: block;
+    }
+  }
+}
+
+@media (max-width: 786px) {
+  .project {
+    width: 100%;
+
+    &__content {
+      flex-direction: column;
+      justify-content: start;
+    }
+
+    &__info {
+      width: 100%;
+      margin-bottom: 2rem;
     }
   }
 }

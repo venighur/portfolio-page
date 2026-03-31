@@ -19,11 +19,11 @@ function Project({ project }: Props) {
           </button>
         </div>
         <div className="project__content">
-          <Carousel images={project.img} />
           <div className="project__info">
             <h3>{project.name}</h3>
             <p>{project.description}</p>
           </div>
+          <Carousel images={project.img} />
         </div>
       </div>
       <button type="button" className="button project__scale" onClick={() => setExpanded(true)}>

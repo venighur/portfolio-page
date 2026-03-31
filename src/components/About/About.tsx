@@ -22,7 +22,9 @@ function About() {
             Corporis numquam pariatur praesentium.
           </p>
         </div>
-        <img src="photo.webp" alt="photo" />
+        <div className="photo">
+          <img src="photo.webp" alt="photo" />
+        </div>
       </div>
       <div className="about__skills">
         <div>
