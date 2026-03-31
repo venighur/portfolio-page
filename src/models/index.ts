@@ -1,15 +1,9 @@
-export interface IAbout {
-  avatar: string;
-  text: string;
-}
-
-export interface IImage {
+export interface IProject {
   name: string;
-  img: string;
+  img: string[];
   description: string;
 }
 
 export interface IData {
-  about: IAbout;
-  portfolio: IImage[];
+  portfolio: IProject[];
 }

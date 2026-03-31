@@ -1,33 +1,8 @@
 {
-  "about": {
-    "avatar": "/photo.webp",
-    "text": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur blanditiis debitis eos eum ex, excepturi facere fuga fugit, id in ipsa ipsum magnam minus perferendis quae repellat rerum tenetur voluptatum. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus aliquid animi autem, blanditiis corporis dicta distinctio dolores eius eum fugiat ipsum iure minus neque optio quo similique sint suscipit temporibus? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusantium corporis impedit molestiae quaerat? Adipisci doloribus eius enim, eos iste itaque molestias nam neque, rem repellat, sed tempora totam veritatis voluptatum? Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur blanditiis debitis eos eum ex, excepturi facere fuga fugit, id in ipsa ipsum magnam minus perferendis quae repellat rerum tenetur voluptatum."
-  },
-
   "portfolio": [
     {
-      "img": "pic1.jpg",
-      "name": "Pic1",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur blanditiis debitis eos eum ex, excepturi facere fuga fugit, id in ipsa ipsum magnam minus perferendis quae repellat rerum tenetur voluptatum."
-    },
-    {
-      "img": "pic2.jpg",
-      "name": "Pic2",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur blanditiis debitis eos eum ex, excepturi facere fuga fugit, id in ipsa ipsum magnam minus perferendis quae repellat rerum tenetur voluptatum."
-    },
-    {
-      "img": "pic3.jpg",
-      "name": "Pic3",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur blanditiis debitis eos eum ex, excepturi facere fuga fugit, id in ipsa ipsum magnam minus perferendis quae repellat rerum tenetur voluptatum."
-    },
-    {
-      "img": "pic4.jpg",
-      "name": "Pic4",
-      "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur blanditiis debitis eos eum ex, excepturi facere fuga fugit, id in ipsa ipsum magnam minus perferendis quae repellat rerum tenetur voluptatum."
-    },
-    {
-      "img": "pic4.jpg",
-      "name": "Pic5",
+      "img": ["pic1.jpg", "pic2.jpg", "pic3.jpeg"],
+      "name": "Collection 1",
       "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur blanditiis debitis eos eum ex, excepturi facere fuga fugit, id in ipsa ipsum magnam minus perferendis quae repellat rerum tenetur voluptatum."
     }
   ]

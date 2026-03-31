@@ -3,18 +3,16 @@ import Header from './components/Header';
 import About from './components/About';
 import Portfolio from './components/Portfolio';
 import Footer from './components/Footer';
-import { IAbout, IImage, IData } from './models';
+import { IProject, IData } from './models';
 import './App.scss';
 
 function App() {
-  const [about, setAbout] = useState<IAbout>({ avatar: '', text: '' });
-  const [portfolio, setPortfolio] = useState<IImage[]>([]);
+  const [portfolio, setPortfolio] = useState<IProject[]>([]);
 
   useEffect(() => {
     async function fetchData() {
       const response = await fetch('/data.json');
       const json: IData = await response.json();
-      setAbout(json.about);
       setPortfolio(json.portfolio);
     }
 
@@ -24,7 +22,7 @@ function App() {
   return (
     <div>
       <Header />
-      <About data={about} />
+      <About />
       <Portfolio portfolio={portfolio} />
       <Footer />
     </div>

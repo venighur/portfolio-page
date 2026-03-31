@@ -1,10 +1,10 @@
 import React from 'react';
-import { ImageCard } from './ImageCard';
-import { IImage } from '../../models';
+import Project from '../Project/Project';
+import { IProject } from '../../models';
 import './Portfolio.scss';
 
 type Props = {
-  portfolio: IImage[];
+  portfolio: IProject[];
 };
 
 function Portfolio({ portfolio }: Props) {
@@ -12,7 +12,7 @@ function Portfolio({ portfolio }: Props) {
     <div id="portfolio" className="portfolio">
       <h1 className="title">мои работы</h1>
       <div className="portfolio__list">
-        {portfolio.map((image) => <ImageCard key={image.img} image={image} />)}
+        {portfolio.map((project, i) => <Project key={`project-${i}`} project={project} />)}
       </div>
     </div>
   );

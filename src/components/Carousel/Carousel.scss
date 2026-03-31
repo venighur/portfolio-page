@@ -1,0 +1,70 @@
+.carousel {
+  &__container {
+    width: 65%;
+  }
+
+  &__wrapper {
+    display: flex;
+    overflow-x: scroll;
+    width: 70rem;
+    scroll-snap-type: x mandatory; /* Snaps to each item */
+    -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+    /* Hide scrollbar for aesthetic purposes */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+    &::-webkit-scrollbar {
+      display: none; /* Chrome, Safari, Opera */
+    }
+  }
+
+  &__item {
+    flex: 0 0 100%;
+    width: 100%;
+    scroll-snap-align: center;
+    position: relative;
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+    }
+  }
+
+  &__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(246, 243, 237);
+    cursor: pointer;
+    z-index: 10;
+    span {
+      font-size: 3rem;
+    }
+    &--forward {
+      right: 0.5rem;
+    }
+    &--back {
+      left: 0.5rem;
+    }
+  }
+
+  &__navigation {
+    display: flex;
+    margin-top: 0.5rem;
+  }
+
+  &__link {
+    width: 10rem;
+    margin-right: 0.5rem;
+    display: flex;
+    padding: 2px;
+    border-radius: 6px;
+    border: 2px solid transparent;
+    &.active {
+      border-color: rgb(246, 243, 237);
+    }
+    img {
+      width: 100%;
+      border-radius: 3px;
+    }
+  }
+}

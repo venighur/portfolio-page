@@ -1,79 +1,9 @@
 .portfolio {
   padding: 5rem 2rem 2rem 2rem;
+  min-height: 100vh;
   &__list {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-  }
-}
-
-.image-card {
-  width: 49%;
-  margin-bottom: 1.5rem;
-
-  &__scale {
-    cursor: pointer;
-    overflow: hidden;
-    border-radius: 12px;
-    &:hover img {
-      transform: scale(1.1);
-    }
-    img {
-      width: 100%;
-      transition: transform ease 1s;
-    }
-  }
-
-  &__header {
-    display: flex;
-    justify-content: space-between;
-  }
-
-  &__close {
-    color: rgb(246, 243, 237);
-    font-size: 3rem;
-  }
-
-  &__content {
-    display: flex;
-    justify-content: space-between;
-    padding: 3rem;
-    height: calc(100vh - 5rem);
-  }
-
-  &__img {
-    width: 65%;
-    img {
-      width: 100%;
-    }
-  }
-
-  &__info {
-    width: 30%;
-    h3 {
-      font-size: 1.75rem;
-      margin-top: 0.5rem;
-      margin-bottom: 1rem;
-      font-weight: 500;
-      font-style: italic;
-    }
-    p {
-      line-height: 1.5;
-    }
-  }
-
-  &__expanded {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 100;
-    background: rgb(1, 1, 39);
-    padding: 2.5rem 2rem;
-    height: 100vh;
-    &.show {
-      display: block;
-    }
   }
 }

@@ -1,12 +1,7 @@
 import React from 'react';
-import { IAbout } from '../../models';
 import './About.scss';
 
-type Props = {
-  data: IAbout
-};
-
-function About({ data }: Props) {
+function About() {
   return (
     <div id="about" className="about">
       <div className="about__personal">
@@ -16,9 +11,18 @@ function About({ data }: Props) {
       <div className="about__text">
         <div className="text">
           <h2>коротко обо мне</h2>
-          <p>{data.text}</p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut debitis explicabo nobis quae voluptatem!
+            Deleniti dolorum enim eos excepturi, facilis odio quam repellendus sit tempora vero?
+            Corporis numquam pariatur praesentium.
+          </p>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut debitis explicabo nobis quae voluptatem!
+            Deleniti dolorum enim eos excepturi, facilis odio quam repellendus sit tempora vero?
+            Corporis numquam pariatur praesentium.
+          </p>
         </div>
-        <img src={data.avatar} alt="photo" />
+        <img src="photo.webp" alt="photo" />
       </div>
       <div className="about__skills">
         <div>
