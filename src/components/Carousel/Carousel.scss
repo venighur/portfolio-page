@@ -6,7 +6,7 @@
   &__wrapper {
     display: flex;
     overflow-x: scroll;
-    width: 70rem;
+    width: 100%;
     scroll-snap-type: x mandatory; /* Snaps to each item */
     -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
     /* Hide scrollbar for aesthetic purposes */
@@ -69,7 +69,7 @@
   }
 }
 
-@media (max-width: 786px) {
+@media (max-width: 1024px) {
   .carousel {
     &__container {
       width: 100%;
